@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- GKE clusters no longer show "credentials have expired" while `kubectl` works,
+  for Google Workspace accounts that require periodic reauthentication
+
 ## [0.5.0] - 2026-10-27
 
 ### Added
