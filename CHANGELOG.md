@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Row action menus near the bottom of a list now open upward instead of running
+  off the screen
+
 ## [0.5.1] - 2026-12-17
 
 ### Fixed
